@@ -2,3 +2,17 @@
 # Professional Work Samples
 
 Selected professional work products related to public health research, analytics, program evaluation, and data visualization.
+
+Infographics: 
+- **Nevada Medicaid 2023 Maternal Health Infographic:** I was the lead on designing, building, and finalizing this product. I pulled and prepared some data and worked with other analysts to procure other data, but I built all Nevada-specific tables and graphs in this document.
+- **Identifying Gaps in Care - Health Outcomes of Infants with PSE in Nevada - 2018 -2020** - 
+
+Weblinks: 
+- **Office of Analytics Public Dashboards & Reports:** I have assisted with strategic direction and editorial guidance on all public facing items at some point in their developement and finalziation.
+- **2024 Behavioral Health - Epidemiological Profile - Nevada:** I have assisted with the design, narrative, redesign, and editing of this biennial report (and its regional iterations) for the last three publication cycles.
+- **2024 Sentinel Events Summary: **I assisted with the redesign of this annual report and streamlining of the narrative content.
+
+Presentations:
+- **Prenatal Substance and Marijuana Use, NAS, and Child Welfare Impacts **- This was a presentation I built and gave to the Joint Interim Committee on Health and Human Services.
+- **Nevada American Indian/Alaska Native (AI-AN) Data Summary:** This was a presentation I built and gave to the Nevada Indian Commission at the request of a Deputy Director of the Department of Health and Human Services.
+

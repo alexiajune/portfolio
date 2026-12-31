@@ -12,7 +12,7 @@ Presentations:
 - **Nevada American Indian/Alaska Native (AI-AN) Data Summary:** This was a presentation I built and gave to the Nevada Indian Commission at the request of a Deputy Director of the Department of Health and Human Services.
 
 Dashboard:
-- **DCFS Children Placed in Out of State Residential Treatment Centers:** - I designed and built this dashboard using PowerBI and collated the data used in this presentation. This dashboard is now maintained by others in our office, but I was directly responsible for it in a previous role.
+- [**DCFS Children Placed in Out of State Residential Treatment Centers:**](https://app.powerbigov.us/view?r=eyJrIjoiOTE2MjJiMTctOWVjNC00MDIzLThhNjctZWJjOTI2OTJlMzFkIiwidCI6ImU0YTM0MGU2LWI4OWUtNGU2OC04ZWFhLTE1NDRkMjcwMzk4MCJ9) - I designed and built this dashboard using PowerBI and collated the data used in this presentation. This dashboard is now maintained by others in our office, but I was directly responsible for it in a previous role.
   
 Weblinks to other Reports and Dashboards: 
 - **Office of Analytics Public Dashboards & Reports:** I have assisted with strategic direction and editorial guidance on all public facing items at some point in their developement and finalziation.

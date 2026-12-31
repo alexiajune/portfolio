@@ -2,7 +2,7 @@
 
 Alexia Benshoof
 
-Public health and human services analytics professional with experience in program evaluation, population health research, data visualization, and health policy analysis.
+Public health and human services analytics professional with experience in population health research and data visualization.
 
 ## Repository Contents
 

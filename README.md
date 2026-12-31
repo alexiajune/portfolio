@@ -1,4 +1,4 @@
-#Portfolio
+# Portfolio
 
 Alexia Benshoof
 
@@ -8,10 +8,10 @@ Repository Contents
 
 ## Academic Work
 
-- Selected academic work products related to coursework, projects, or papers as a part of study in biostatistics and health analytics.
+- Selected academic work products related to final projects or papers for various graduate coursework related to biostatistics and health analytics.
 
 ## Professional Work
 
-- Selected professional work products related to public health research presentations, data visualizations, public-facing reports, and public dashboards.
-- Materials included are approved for public sharing, and do not contain confidential, proprietary, or protected information.
+- Selected professional work products related to public health research presentations, data visualizations, dashboards, or reports.
+- Materials included in this folder are all approved for public sharing and do not contain confidential, proprietary, or protected information.
 

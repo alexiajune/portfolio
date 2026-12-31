@@ -1,7 +1,7 @@
 
 # Academic Work Samples
 
-Examples from graduate coursework, projects, or papers.
+Examples from final projects from various graduate classes I have taken in the last two years. Many of these are slides from presentations given to the professor and class at the end of the term.
 
 - **CHS 703 Applied Health Data Analysis - Final Project Paper & Presentation:** Predicting Aging Out of Foster Care in Nevada (2018–2022) Using NCANDS and AFCARS Data: The Roles of Parental Substance Use and Child Serious Emotional Disturbance Status
   

@@ -13,7 +13,7 @@ Presentations:
 
 Dashboard:
 - **DCFS Children Placed in Out of State Residential Treatment Centers:** - I designed and built this dashboard using PowerBI and collated the data used in this presentation. This dashboard is now maintained by others in our office, but I was directly responsible for it in a previous role.
-- 
+  
 Weblinks to other Reports and Dashboards: 
 - **Office of Analytics Public Dashboards & Reports:** I have assisted with strategic direction and editorial guidance on all public facing items at some point in their developement and finalziation.
 - **2024 Behavioral Health - Epidemiological Profile - Nevada:** I have assisted with the design, narrative, redesign, and editing of this biennial report (and its regional iterations) for the last three publication cycles.

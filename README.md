@@ -8,10 +8,10 @@ Public health and human services analytics professional with experience in popul
 
 ### Academic Work
 
-- Selected academic work products related to final projects or papers for various graduate coursework related to biostatistics and health analytics.
+- Selected academic work products related to final projects or papers for various graduate coursework in biostatistics and health analytics.
 
 ### Professional Work
 
-- Selected professional work products related to public health research presentations, data visualizations, dashboards, or reports.
+- Selected professional work products related to public health data visualizations, research presentations, dashboards, or reports.
 - Materials included in this folder are all approved for public sharing and do not contain confidential, proprietary, or protected information.
 

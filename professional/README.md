@@ -15,8 +15,10 @@ Dashboard:
 - [**DCFS Children Placed in Out of State Residential Treatment Centers:**](https://app.powerbigov.us/view?r=eyJrIjoiOTE2MjJiMTctOWVjNC00MDIzLThhNjctZWJjOTI2OTJlMzFkIiwidCI6ImU0YTM0MGU2LWI4OWUtNGU2OC04ZWFhLTE1NDRkMjcwMzk4MCJ9) - I designed and built this dashboard using PowerBI and collated the data used in this presentation. This dashboard is now maintained by others in our office, but I was directly responsible for it in a previous role.
   
 Weblinks to other Reports and Dashboards: 
-- **Office of Analytics Public Dashboards & Reports:** I have assisted with strategic direction and editorial guidance on all public facing items at some point in their developement and finalziation.
-- **2024 Behavioral Health - Epidemiological Profile - Nevada:** I have assisted with the design, narrative, redesign, and editing of this biennial report (and its regional iterations) for the last three publication cycles.
-- **2024 Sentinel Events Summary:** I assisted with the redesign of this annual report and streamlining of the narrative content.
+- [**Office of Analytics Public Dashboards & Reports:**](https://www.nvha.nv.gov/working-together/office-of-analytics/data-dashboards-and-reports-catalog/) I have assisted with strategic direction and editorial guidance on all public facing items at some point in their developement and finalziation.
+- [Maternal Mortality Review Committee Report and Maternal Mortality and Severe Maternal Morbidity Data Report, Nevada, 2022-2023](https://www.nvha.nv.gov/siteassets/content/community/office-of-analytics/Maternal_Mortality_and_Severe_Maternal_Morbidity_-_2022-2023_1.pdf) - I assisted with the redesign and narrative in the analytic section of this biennial report (pages 16-55).
+- [**2024 Sentinel Events Summary:**]() I assisted with the redesign of this annual report and streamlining of the narrative content.
+- [**2024 Behavioral Health - Epidemiological Profile - Nevada:**](https://www.nvha.nv.gov/siteassets/content/community/office-of-analytics/2024_Nevada_Epidemiologic_Profile_2.pdf) I have assisted with the design, narrative, redesign, and editing of this biennial report (and its regional iterations) for the last three publication cycles.
+
 
 
